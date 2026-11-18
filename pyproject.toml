@@ -1,0 +1,28 @@
+#
+# For licensing see accompanying LICENSE file.
+# Copyright (C) 2026 Apple Inc. All Rights Reserved.
+#
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tla"
+version = "0.1.0"
+description = "Theoretical limits of language model alignment: best achievable reward gain vs. KL from base-model samples."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = ["torch>=2.0"]
+
+[project.optional-dependencies]
+examples = ["matplotlib", "jupyter", "transformers>=4.56", "datasets"]
+trl = ["trl>=0.29", "transformers>=4.56", "accelerate", "matplotlib", "pillow", "wandb"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tla*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

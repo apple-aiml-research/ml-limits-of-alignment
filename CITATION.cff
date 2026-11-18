@@ -1,0 +1,33 @@
+#
+# For licensing see accompanying LICENSE file.
+# Copyright (C) 2026 Apple Inc. All Rights Reserved.
+#
+cff-version: 1.2.0
+message: "Please cite our paper if you find this work useful in your research."
+type: software
+title: "tla: Theoretical Limits of Alignment"
+url: "https://github.com/apple-aiml-research/ml-limits-of-alignment"
+authors:
+  - family-names: Monteiro Paes
+    given-names: Lucas
+  - family-names: Mackraz
+    given-names: Natalie
+  - family-names: Theobald
+    given-names: Barry-John
+  - family-names: Danieli
+    given-names: Federico
+preferred-citation:
+  type: article
+  title: "Theoretical Limits of Language Model Alignment"
+  authors:
+    - family-names: Monteiro Paes
+      given-names: Lucas
+    - family-names: Mackraz
+      given-names: Natalie
+    - family-names: Theobald
+      given-names: Barry-John
+    - family-names: Danieli
+      given-names: Federico
+  year: 2026
+  journal: "arXiv preprint arXiv:2605.07105"
+  url: "https://arxiv.org/abs/2605.07105"

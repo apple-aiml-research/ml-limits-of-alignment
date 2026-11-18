@@ -1,0 +1,58 @@
+Acknowledgements
+Portions of this TLA Software may utilize the following copyrighted
+material, the use of which is hereby acknowledged.
+
+_____________________
+
+Costa Huang (cleanrl/EleutherAI_pythia-1b-deduped__sft__tldr and
+cleanrl/EleutherAI_pythia-1b-deduped__reward__tldr)
+    MIT License
+
+EleutherAI (EleutherAI/pythia-1b-deduped)
+    Apache License Version 2.0
+    http://www.apache.org/licenses/
+
+Facebook, Inc. (PyTorch)
+    Copyright (c) 2016-     Facebook, Inc            (Adam Paszke)
+    Copyright (c) 2014-     Facebook, Inc            (Soumith Chintala)
+    Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)
+    Copyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)
+    Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)
+    Copyright (c) 2011-2013 NYU                      (Clement Farabet)
+    Copyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)
+    Copyright (c) 2006      Idiap Research Institute (Samy Bengio)
+    Copyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)
+
+Jeffrey A. Clark and contributors (Pillow)
+    Copyright © 1997-2011 by Secret Labs AB
+    Copyright © 1995-2011 by Fredrik Lundh and contributors
+    Copyright © 2010 by Jeffrey 'Alex' Clark and contributors
+    MIT-CMU License
+
+Jupyter Development Team (Jupyter)
+    Copyright (c) 2001-2015, IPython Development Team
+    Copyright (c) 2015-, Jupyter Development Team
+    BSD 3-Clause License
+
+Matplotlib Development Team (Matplotlib)
+    Copyright (c) 2012- Matplotlib Development Team; All Rights Reserved
+    Copyright (c) 2002-2011 John D. Hunter; All Rights Reserved
+    Matplotlib License (PSF-based)
+
+Shahbaz Syed, Michael Voelske, Martin Potthast, and Benno Stein (Dataset for generating TL;DR)
+    Syed, S., Voelske, M., Potthast, M., & Stein, B. (2018). Dataset for generating TL;DR [Dataset]. Zenodo.
+    https://doi.org/10.5281/zenodo.1168855
+    Creative Commons Attribution 4.0 International (CC BY 4.0)
+    https://creativecommons.org/licenses/by/4.0/legalcode
+    Filtered and processed version: trl-lib/tldr, by the Hugging Face TRL team
+    https://huggingface.co/datasets/trl-lib/tldr
+
+The Hugging Face team (Huggingface Transformers, TRL, Accelerate, and Datasets)
+    Copyright 2018- The Hugging Face team. All rights reserved.
+    Copyright 2020-2026 The HuggingFace Team
+    Apache License Version 2.0
+    http://www.apache.org/licenses/
+
+Weights and Biases, Inc. (wandb)
+    Copyright (c) 2021 Weights and Biases, Inc.
+    MIT License
